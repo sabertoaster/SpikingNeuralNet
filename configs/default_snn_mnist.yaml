@@ -1,0 +1,14 @@
+data_path: "data/mnist"
+device: "cuda"
+epochs: 10
+checkpoint_interval: 5
+
+model:
+  n_time_steps: 128
+  begin_eval: 0
+  layer:
+    n_inputs: 
+    n_hidden: 100
+    decay_multiplier: 0.9
+    threshold: 2.0
+    penalty_threshold: 2.5

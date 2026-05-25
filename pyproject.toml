@@ -1,0 +1,12 @@
+[project]
+name = "spikingnn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "pyyaml>=6.0.2",
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+]
