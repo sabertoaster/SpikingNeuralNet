@@ -10,3 +10,5 @@ wheels/
 .venv
 Spiking Neural Networks with PyTorch.ipynb
 notebook.py
+checkpoints
+data/mnist/MNIST/raw
